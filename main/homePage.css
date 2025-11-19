@@ -1,0 +1,217 @@
+@font-face {
+    font-family: 'Bernoru'; /* font*/
+    src: url('fonts/Bernoru-BlackUltraExpandedTrial.otf') format('opentype'); 
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f9f8eb;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;  /* puts logo on left, nav on right */
+  align-items: center;             /* vertically centers items */
+  background-color: #f9f8eb;       /* change this color as you like */
+  padding: 15px 40px;              /* space inside the header */
+  color: white;  
+  border-bottom: 1px solid #000;                  /* text color */
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between logo and name */
+}
+
+.logo-container img {
+  height: 50px; /* adjust logo size */
+  border-radius: 50%;
+}
+
+.navPage a{
+  text-decoration: none;
+  color: #000000;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: 'Bernoru', Arial, sans-serif;
+  text-transform: uppercase;
+  margin-left: 30px;
+}
+
+.navPage a:hover {
+  text-decoration: underline;
+}
+
+.navPage a.active {
+  text-decoration: underline solid 3px #704c3e;
+  /* text-decoration-color: #704c3e; */
+}
+
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: bold;
+  /* font-family: 'Roboto', sans-serif; */
+  font-family: 'Bernoru', Arial, sans-serif;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav p {
+  margin: 0;
+  color: #000000;
+}
+
+/* container */
+.startButton{
+  display: flex;             /* inline-flex so width adapts to content */
+  justify-content: center;
+  align-items: center;
+  background-color: #7c5b3a;        /* goldish beige bar */
+  padding: 20px 60px;               /* reduce huge horizontal padding */
+  margin: 10px 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border: 1px solid #000;
+  /* border-radius: 28px; */
+}
+
+/* text inside the bar */
+.startButton h2.order {
+  margin: 0;
+  color: #fff;                      /* default white text */
+  font-size: 1.2rem;
+  transition: color 0.25s ease;     /* animate color change */
+}
+
+.startButton:hover {
+  background-color: transparent;    
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+.startButton:hover h2.order {
+  color: #000;                      
+}
+
+
+/* ===== Hero Section ===== */
+#hero {
+  background-color: #704c3e; /* soft beige background */
+  padding: 20px 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  margin: 30px;
+  /* border-radius: 20px; */
+  margin-top: 0;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.hero-image img {
+  width: 380px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.hero-text {
+  flex: 1;
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  color: #f9f8eb;
+  margin-bottom: 10px;
+}
+
+.hero-text h2 {
+  font-size: 1.3rem;
+  color: #f9f8eb;
+  margin-bottom: 25px;
+  font-family: 'Bernoru', Arial, sans-serif;
+}
+
+.seeMore {
+  background-color: #000000;
+  color: white;
+  font-size: 1.1rem;
+  border: 1px solid #000;
+  border-radius: 30px;
+  padding: 12px 35px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Bernoru', Arial, sans-serif;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.seeMore:hover {
+  background-color: transparent;
+  transform: scale(1.05);
+  border-color: #000;
+  border-width: 500;
+}
+
+.moreSection{
+    text-align: center;
+    text-transform: uppercase;
+    font-family: 'Bernoru', Arial, sans-serif;
+    margin-bottom: 20px;
+}
+
+#contact {
+  background-color: #8e7255; /* deep coffee brown */
+  color: #fff;            /* soft beige text */
+  padding: 40px 10%;
+  margin: 0;
+  display: flex;
+  justify-content: center; /* centers everything */
+  font-family: 'Bernoru', Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: center; /* space between contact + follow */
+  align-items: flex-start;
+  gap: 60px; /* spacing between the two blocks */
+  max-width: 900px; /* keeps them centered nicely */
+  width: 100%;
+}
+
+.contact-info h2 {
+  color: #000; /* accent gold */
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.footer-container p {
+  text-align: center;
+  margin-bottom: 2px;
+}

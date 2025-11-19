@@ -1,0 +1,191 @@
+@font-face {
+    font-family: 'Bernoru'; /* font*/
+    src: url('fonts/Bernoru-BlackUltraExpandedTrial.otf') format('opentype'); 
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* header section */
+header {
+  display: flex;
+  justify-content: space-between;  /* puts logo on left, nav on right */
+  align-items: center;             /* vertically centers items */
+  background-color: #f9f8eb;       /* change this color as you like */
+  padding: 15px 40px;              /* space inside the header */
+  color: white;                    /* text color */
+}
+
+/* logo and website name */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between logo and name */
+}
+
+.logo-container img {
+  height: 50px; /* adjust logo size */
+  border-radius: 50%;
+}
+
+.company-name {
+  text-decoration: none;
+  color: #000000;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: 'Bernoru', Arial, sans-serif;
+  text-transform: uppercase;
+  margin-left: 30px;
+}
+
+/* Nav */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: bold;
+  /* font-family: 'Roboto', sans-serif; */
+  font-family: 'Bernoru', Arial, sans-serif;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav p {
+  margin: 0;
+  color: #000000;
+}
+
+/* hero image and text section */
+#hero-section {
+  background-image: url('./img/background.png'); /* bg image */
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  min-height: 541px;          /* height of img*/
+  display: flex;
+  flex-direction: column;     /* stack text + button vertically */
+  justify-content: center;    /* center vertically */
+  align-items: center;        /* center horizontally */
+  text-align: center;
+  gap: 20px;                  /* space between text group and button */
+}
+
+
+.quote_text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  padding: 20px;
+}
+
+/* Main Quote (H1) */
+.quote_text h1 {
+  background: #704c3e;
+  color: #fff;
+  font-family: 'Bernoru', Arial, sans-serif;
+  font-weight: bold;
+  font-size: 1.3rem;
+  padding: 10px 30px;
+  border-radius: 25px;
+  margin: 8px 0;
+  /* box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15); */
+  max-width: 600px;
+  text-transform: uppercase;
+}
+
+/* Sub Text (H2 - first) */
+.quote_text h2:nth-child(2) {
+  background: #c7ae78;
+  color: #fff;
+  font-family: 'Bernoru', Arial, sans-serif;
+  font-weight: bold;
+  font-size: 1.3rem;
+  padding: 10px 30px;
+  border-radius: 25px;
+  margin: 8px 0;
+  /* box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15); */
+  max-width: 600px;
+  text-transform: uppercase;
+}
+
+/* Sub Text (H2 - second, longer text) */
+.quote_text h2:nth-child(3) {
+  background: #c7ae78;
+  color: #fff;
+  font-family: 'Bernoru', Arial, sans-serif;
+  font-weight: bold;
+  font-size: 1.2rem;
+  padding: 10px 40px;
+  border-radius: 25px;
+  margin: 8px 0;
+  /* box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15); */
+  max-width: 700px;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.startButton {
+  background-color: #000;     /* black button */
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 40px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-family: 'Bernoru', Arial, sans-serif;
+  transition: 0.3s ease;
+  text-transform: uppercase;
+}
+
+.startButton:hover {
+  background-color: white;
+  color: #000;
+
+}
+
+/* Animation on load */
+.quote_text h1, 
+.quote_text h2, .startButton {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.quote_text h2:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.quote_text h2:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+.startButton {
+    animation-delay: 0.6s;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
